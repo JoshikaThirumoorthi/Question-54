@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+}
+
+/* Center */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 25px;
+  width: 320px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* Title */
+h2 {
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: #333;
+}
+
+/* Info text */
+.info {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+/* Shortcut badges */
+.shortcuts {
+  margin-bottom: 15px;
+}
+
+.shortcuts span {
+  background: #f1f1f1;
+  padding: 5px 8px;
+  border-radius: 5px;
+  margin: 3px;
+  display: inline-block;
+  font-size: 13px;
+}
+
+.output {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 10px;
+  background: #f8fafc;
+  border: 1px solid #e0e0e0;
+  text-align: left;
+}
+
+/* Each row */
+.output p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+/* Label styling */
+.label {
+  font-weight: 600;
+  color: #555;
+}
+
+/* Value styling */
+.value {
+  color: #2e7d32;
+  font-weight: 500;
+}
